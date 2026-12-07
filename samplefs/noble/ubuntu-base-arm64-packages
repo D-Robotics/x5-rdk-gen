@@ -14,6 +14,7 @@ cpio
 cryptsetup
 device-tree-compiler
 diffutils
+dnsmasq-base
 dos2unix
 dosfstools
 e2fsprogs
