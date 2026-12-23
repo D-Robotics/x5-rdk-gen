@@ -44,6 +44,7 @@ libavformat-dev
 libavutil58
 libavutil-dev
 libblkid1
+libboost-all-dev
 libboost-date-time-dev
 libboost-dev
 libboost-thread-dev
