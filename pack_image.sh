@@ -146,6 +146,11 @@ function install_packages()
         install_deb_chroot "${deb_name}" "${dst_dir}"
     done
 
+    if ! chroot "${dst_dir}" /bin/bash -c "apt-get check"; then
+        echo "[ERROR]: Unmet package dependencies detected in rootfs" >&2
+        exit 1
+    fi
+
     chroot "${dst_dir}" /bin/bash -c "apt clean"
     echo "Install hobot packages is finished"
     return 0
